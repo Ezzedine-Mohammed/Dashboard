@@ -1,0 +1,43 @@
+.box::before {
+  content: "15/6/2022";
+  position: absolute;
+  font-size: 13px;
+  right: 10px;
+  top: 10px;
+  color: var(--grey-color);
+}
+.box .team img {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  border: 2px solid white;
+  cursor: pointer;
+}
+.box .team img:not(:first-child) {
+  margin-left: -15px;
+}
+.box .team img:hover {
+  z-index: 10;
+}
+.box .skills {
+  justify-content: flex-end;
+}
+@media (max-width: 767px) {
+  .box .skills {
+    justify-content: flex-start;
+  }
+}
+.box .progress {
+  width: clamp(130px, 50%, 300px);
+  height: 8px;
+}
+
+.box .progress span.bg-red {
+  width: 50%;
+}
+.box.progress span.bg-blue {
+  width: 100%;
+}
+.box .progress span.bg-green {
+  width: 70%;
+}

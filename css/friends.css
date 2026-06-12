@@ -1,0 +1,62 @@
+.info {
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+.box .avatar {
+  width: 100px;
+  height: 100px;
+}
+.box i {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+.box-head div:first-child {
+  top: 10px;
+  left: 10px;
+}
+.box-head div:first-child i {
+  cursor: pointer;
+}
+.box-head div:first-child i:hover {
+  color: white;
+  background-color: var(--blue-color);
+}
+.box-content {
+  height: unset;
+}
+.box.vip .box-content::before {
+  content: "VIP";
+  font-size: 40px;
+  color: var(--red-color);
+  font-weight: bold;
+  opacity: 0.2;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  -o-transform: translateY(-50%);
+}
+.box-content p {
+  font-weight: 500;
+}
+.box-content p::before {
+  font-family: var(--fa-style-family-classic);
+  font-size: 15px;
+  margin-right: 10px;
+}
+p.friend::before {
+  content: "\f118";
+}
+p.projects::before {
+  content: "\f386";
+  font-weight: 900;
+}
+p.articles::before {
+  content: "\f1ea";
+}
+.box-foot button {
+  cursor: pointer;
+}

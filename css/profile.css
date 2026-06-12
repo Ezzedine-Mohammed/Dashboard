@@ -1,0 +1,105 @@
+/* start component */
+.toggler-checkbox {
+  width: 78px;
+  height: 20px;
+}
+.toggler-checkbox::before {
+  height: 70%;
+  font-size: 10px;
+}
+/* end component */
+/* start account-info */
+.account-info {
+  overflow: hidden;
+}
+@media (max-width: 767px) {
+  .account-info {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.account-info .avatar-box {
+  padding-inline: 40px;
+  border-right: 2px solid #eee;
+}
+@media (max-width: 767px) {
+  .account-info .avatar-box {
+    width: fit-content;
+    border: none;
+    border-bottom: 2px solid #eee;
+  }
+}
+.account-info .avatar-box img {
+  width: 120px;
+  height: 120px;
+  aspect-ratio: 1;
+}
+.account-info .avatar-box .progress {
+  height: 4px;
+  width: 50%;
+  background-color: #eee;
+}
+.account-info .avatar-box .progress span {
+  width: 70%;
+  display: block;
+}
+.account-info .info-part > div:hover {
+  background-color: #f9f9f9;
+}
+.account-info .info-part p {
+  white-space: nowrap;
+  min-width: 230px;
+}
+@media (max-width: 767px) {
+  .account-info .info-part p {
+    min-width: unset;
+    white-space: normal;
+  }
+}
+.account-info .info-part span {
+  font-weight: normal;
+}
+
+@media (max-width: 767px) {
+  .account-info .info-part > div > div {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* end account-info */
+/* start activities */
+@media (max-width: 991px) {
+  .other-data {
+    gap: 10px;
+    flex-direction: column;
+  }
+}
+.skills {
+  width: 350px;
+}
+@media (max-width: 991px) {
+  .skills {
+    width: 100%;
+  }
+  .activities .box-content {
+    text-align: center;
+  }
+  .activities .box-content li {
+    gap: 20px;
+    flex-direction: column;
+  }
+  .activities .box-content li div:first-child {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .activities .box-content .text {
+    gap: 10px;
+  }
+}
+.activities .box-content img {
+  width: 64px;
+  height: 64px;
+}
+/* end activities */
