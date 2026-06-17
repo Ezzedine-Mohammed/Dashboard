@@ -763,9 +763,11 @@ header .icon i::after {
   border-spacing: 0;
   white-space: nowrap;
   width: 100%;
+  border-collapse: collapse;
 }
 .projects table th {
   padding: 15px;
+  border: 1px solid #eee;
 }
 .projects table tbody tr:hover {
   background-color: #faf7f7;
